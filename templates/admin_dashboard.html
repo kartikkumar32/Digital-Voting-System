@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🧑‍💼 Admin Dashboard</h2>
+
+    <button onclick="window.location.href='/result'">📊View Results</button>
+
+<button onclick="window.location.href='/voters'">👥View Voters</button>
+
+<button onclick="window.location.href='/close_voting'">⛔Close Voting</button>
+
+    <button onclick="window.location.href='/login'">Logout</button>
+</div>
+
+</body>
+</html>

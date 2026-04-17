@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🗳️ Online Voting System</h2>
+    <p>Government of India</p>
+
+    <h3>Select Candidate</h3>
+
+    <form action="/vote" method="post">
+        <label>
+            <input type="radio" name="candidate" value="1" required>
+            Candidate A
+        </label><br><br>
+
+        <label>
+            <input type="radio" name="candidate" value="0">
+            Candidate B
+        </label>
+
+        <button type="submit">Submit Vote</button>
+    </form>
+</div>
+
+</body>
+</html>

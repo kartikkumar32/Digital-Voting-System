@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🗳️ Online Voting System</h2>
+    <p>Government of India</p>
+
+    <h2>Login</h2>
+
+    <form method="post">
+        <input name="voter_id" placeholder="Voter ID" required>
+        <input name="password" type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+
+    <br>
+    <a href="/register">New User? Register</a>
+
+    <hr>
+
+    <h3>Admin?</h3>
+    <a href="/admin">Go to Admin Login</a>
+</div>
+
+</body>
+</html>

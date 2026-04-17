@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🗳️ Online Voting System</h2>
+    <p>Government of India</p>
+
+    <h2>Register</h2>
+
+    <form method="post">
+        <input name="name" placeholder="Name" required>
+        <input name="address" placeholder="Address" required>
+        <input name="voter_id" placeholder="Voter ID" required>
+        <input name="phone" placeholder="Phone Number" required>
+        <input name="password" type="password" placeholder="Password" required>
+
+        <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <br>
+    <a href="/login">Already Registered? Login</a>
+</div>
+
+</body>
+</html>
